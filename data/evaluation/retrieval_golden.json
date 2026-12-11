@@ -1,0 +1,6 @@
+[
+  {"id": "human-oversight", "query": "human supervisor intervene oversight", "expected_sections": ["Human Oversight"], "expected_terms": ["human", "supervisor", "intervene"]},
+  {"id": "risk-management", "query": "risk management identify assess monitor", "expected_sections": ["Risk Management"], "expected_terms": ["risk", "assess", "monitor"]},
+  {"id": "technical-documentation", "query": "technical documentation architecture limitations", "expected_sections": ["Technical Documentation"], "expected_terms": ["technical", "documentation", "architecture"]},
+  {"id": "monitoring-incidents", "query": "monitor system performance incident escalation", "expected_sections": ["Monitoring and Incident Management"], "expected_terms": ["monitor", "incident", "escalation"]}
+]
